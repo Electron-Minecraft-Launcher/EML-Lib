@@ -247,7 +247,7 @@ export { CrashReport }
  *
  * ---
  *
- * @version 2.7.4
+ * @version 2.7.5
  * @license MIT — See the `LICENSE` file for more information
  * @copyright Copyright (c) 2026, GoldFrite and contributors
  */
