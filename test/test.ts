@@ -34,14 +34,8 @@ async function main() {
   const launcher = new EMLLib.Launcher({
     root: 'goldfrite',
     account: new EMLLib.CrackAuth().auth('GoldFrite'),
+    url: 'http://localhost:8080',
     storage: 'isolated',
-    minecraft: {
-      version: '1.21.1',
-      loader: {
-        loader: 'neoforge',
-        version: '21.1.172'
-      }
-    },
     cleaning: {
       // enabled: false,
     }
@@ -105,4 +99,5 @@ async function featureTest() {
 }
 
 main()
+
 
